@@ -13,3 +13,10 @@
 - SHAは**Git blob SHA-1**。SHA-256の検証値ではない。画像の視覚的な独立照合はこの移管操作では未実施。
 - この2枚は資料シートとしての承認済み参照。単体透過MASTER素材が存在することを意味しない。
 - 頭身の確定数値は未設定。外見設定 `../01_settings/appearance.md` を参照。
+
+## 2026-12-17 現行作画資料の登録
+- `characters/aya/04_documents/aya_character_design_sheet_v2.png`：現時点の作画資料としてユーザー確定。三面図・基本表情・フラット描画の現行参照。既存正式参照の置換・MASTER登録は未実施。
+- 構成素材（同フォルダ）：aya_front_flat_trial02.png／aya_side_flat_trial01.png／aya_back_flat_trial02.png／aya_basic_expression_normal.png／aya_hairpins_flat_trial01.png（透過素材）。
+- 保存コミット：31719d63e6fba5a261b7459501e697d7d5f24e96（Museがアップロード担当）。
+- 透過縁の色残りは未修正。原本のまま保存。
+- Muse側承認済み表情9種（フラット／A仕上げ）は docs/connection-tests/final_20261215_*・finishingA_20261215_* に保存済み。2026-12-15承認、用途は当時の基準資料。今後の表情集は基本表情基準で作り直し、以前の表情画像は参照しない。履歴として保持。

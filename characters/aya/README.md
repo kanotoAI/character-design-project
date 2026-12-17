@@ -17,3 +17,7 @@
 
 ## 既存記録の扱い
 古い「未配置」「未確定」の案内は現在の状態ではない。移管履歴は `migration/` と `05_history/` を参照。旧TRIALの見た目の好評価を正式デザイン採用に読み替えない。玲奈の資料と混用しない。
+
+## 2026-12-17 現行基準
+- 現時点の作画基準は `04_documents/aya_character_design_sheet_v2.png`。詳細は manifest.md と appearance.md を参照。
+- 画像のGitHubアップロードはMuse担当。

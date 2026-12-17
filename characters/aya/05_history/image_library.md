@@ -131,3 +131,12 @@
 - ユーザーは生成画像のGitHubアップロード問題が未解決であり、保存できなかった途中画像が参照不能になったと説明。原本1枚の手動登録・Base64読出し成功を、生成→保存→再取得→編集入力の全経路成功へ読み替えない。
 - 長いチャットの移行後に経緯を追えなくなったことはユーザー報告。絵柄変化の原因がチャット移行だけだったとは断定しない。実際の原画像入力・プロンプト等は未確認。
 - 今後はA-006の順に原本・保存・再取得・入力・比較記録を確認する。同じ補完・移植・合成の再実行を「未試行の新方式」と呼ばない。新方式の選定時は過去との差と実行可否を示す。
+
+## 2026-12-17 登録
+| ID | 種別 | 状態 | repository_path |
+|---|---|---|---|
+| AYA-SHEET-V2-20261217 | 作画資料シート | 現時点の作画資料としてユーザー確定 | `characters/aya/04_documents/aya_character_design_sheet_v2.png` |
+| AYA-3VIEW-FLAT-20261217 | 三面図フラット | 現行参照、透過縁色残り未修正 | `characters/aya/04_documents/aya_front_flat_trial02.png` ほか側面・背面 |
+| AYA-BASIC-EXPR-20261217 | 基本表情 | 表情集作り直しの基準 | `characters/aya/04_documents/aya_basic_expression_normal.png` |
+| AYA-HAIRPINS-FLAT-20261217 | ヘアピン単体 | 透過素材、装着最終承認は未 | `characters/aya/04_documents/aya_hairpins_flat_trial01.png` |
+- 保存コミット 31719d63e6fba5a261b7459501e697d7d5f24e96。画像アップロードはMuse担当。
