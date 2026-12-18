@@ -1,0 +1,29 @@
+あや OKを出した画像データ整理（2026-12-17）
+
+■ usable/（そのまま使えるもの）
+・expr_00〜08_*_B_B5685B.png：表情9種フラット版（確定パレット、ベース資料）
+・expr_00〜08_*_A.png：表情9種A仕上げ版（影1段＋帯ハイライト＋チーク＋瞳ハイライト）
+　※大喜び・きょとんの帯ハイライトが少し明るめ
+・fullbody_B_B5685B.png：全身現行版（正面）
+・palette_sheet_B.png：パレットシート（髪影・ハイライトは提案値）
+・hairpin_detail_v2_mirrored_transparent.png：桜ヘアピン資料用反転版（透過）
+・eye_detail_transparent.png：瞳詳細部品（透過）
+・hair_detail_transparent.png：髪詳細部品（透過）
+・uniform_b2_official_front_hairpin.jpg：パン屋制服B-2正式版 正面（帽子なし＋桜ヘアピン）
+・uniform_b2_official_back.jpg：パン屋制服B-2正式版 背面
+
+■ needs_edit/（編集が必要なもの）
+・front_transparent.png / side_transparent.png / back_transparent.png：三面図透過
+　→ フラット化が必要（表情A仕上げと質感がそろっていない）。画素処理は不合格、生成はブロック中
+・uniform_adjusted_hairpin_fixed.jpg：制服（バスト調整後・ヘアピン統一済み）
+　→ ブラウスのボタン7個の位置調整が未完。ポケットが両側にある点も要確認
+・casual_a_adjusted_hairpin_fixed.jpg：私服A（バスト調整後・ヘアピン統一済み）
+　→ カーディガンのボタン5個目と前身頃の流れ、ボタンホールの最終確認が未完
+・mokomoko_adjusted_hairpin_fixed.jpg：もこもこ部屋着（バスト調整後・ヘアピン統一済み）
+　→ 腕全体の配色反転（袖口を白で終わらせる）が未完
+
+■ 含まれていないもの（未承認・試作）
+・設定資料シート試作2枚
+・制服ボタン画素試作、ボタン全部なし版、私服カーディガン提示版
+・三面図フラット化試作（不合格）
+・体型ディテール（45度）素材は存在しない

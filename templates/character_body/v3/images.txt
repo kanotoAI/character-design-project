@@ -1,0 +1,8 @@
+# 正面の全身画像
+turnaround_front = 
+# 側面の全身画像
+turnaround_side = 
+# 背面の全身画像
+turnaround_back = 
+# 正面固定の顔アップ
+basic_expression = 

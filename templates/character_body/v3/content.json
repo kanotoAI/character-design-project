@@ -1,0 +1,214 @@
+{
+  "texts": {
+    "character_name": {
+      "text": "",
+      "description": "キャラクター名"
+    },
+    "sheet_title": {
+      "text": "キャラクターデザイン資料",
+      "description": "キャラクターデザイン資料"
+    },
+    "sheet_description": {
+      "text": "",
+      "description": "資料の説明"
+    },
+    "profile_heading": {
+      "text": "基本プロフィール",
+      "description": "基本プロフィール"
+    },
+    "profile_label_0": {
+      "text": "年齢",
+      "description": "年齢の項目名"
+    },
+    "profile_value_0": {
+      "text": "",
+      "description": "年齢の値"
+    },
+    "profile_label_1": {
+      "text": "身長",
+      "description": "身長の項目名"
+    },
+    "profile_value_1": {
+      "text": "",
+      "description": "身長の値"
+    },
+    "profile_label_2": {
+      "text": "バスト",
+      "description": "バストの項目名"
+    },
+    "profile_value_2": {
+      "text": "",
+      "description": "バストの値"
+    },
+    "profile_label_3": {
+      "text": "ウエスト",
+      "description": "ウエストの項目名"
+    },
+    "profile_value_3": {
+      "text": "",
+      "description": "ウエストの値"
+    },
+    "profile_label_4": {
+      "text": "ヒップ",
+      "description": "ヒップの項目名"
+    },
+    "profile_value_4": {
+      "text": "",
+      "description": "ヒップの値"
+    },
+    "profile_label_5": {
+      "text": "体重",
+      "description": "体重の項目名"
+    },
+    "profile_value_5": {
+      "text": "",
+      "description": "体重の値"
+    },
+    "profile_notes": {
+      "text": "",
+      "description": "プロフィールの補足"
+    },
+    "body_heading": {
+      "text": "体型の特徴",
+      "description": "体型の特徴"
+    },
+    "body_description": {
+      "text": "",
+      "description": "体型の特徴を入力"
+    },
+    "hair_heading": {
+      "text": "髪型のポイント",
+      "description": "髪型のポイント"
+    },
+    "hair_description": {
+      "text": "",
+      "description": "髪型の特徴を入力"
+    },
+    "turnaround_heading": {
+      "text": "三面図",
+      "description": "三面図"
+    },
+    "turnaround_description": {
+      "text": "正面・側面・背面を共通の縮尺で配置",
+      "description": "正面・側面・背面を共通の縮尺で配置"
+    },
+    "caption_front": {
+      "text": "正面",
+      "description": "正面"
+    },
+    "caption_side": {
+      "text": "側面",
+      "description": "側面"
+    },
+    "caption_back": {
+      "text": "背面",
+      "description": "背面"
+    },
+    "turnaround_notes": {
+      "text": "",
+      "description": "三面図の補足"
+    },
+    "palette_heading": {
+      "text": "カラーパレット",
+      "description": "カラーパレット"
+    },
+    "color_part_0": {
+      "text": "",
+      "description": "部位名"
+    },
+    "color_hex_0": {
+      "text": "",
+      "description": "HEX値"
+    },
+    "color_note_0": {
+      "text": "",
+      "description": "色の状態・補足"
+    },
+    "color_part_1": {
+      "text": "",
+      "description": "部位名"
+    },
+    "color_hex_1": {
+      "text": "",
+      "description": "HEX値"
+    },
+    "color_note_1": {
+      "text": "",
+      "description": "色の状態・補足"
+    },
+    "color_part_2": {
+      "text": "",
+      "description": "部位名"
+    },
+    "color_hex_2": {
+      "text": "",
+      "description": "HEX値"
+    },
+    "color_note_2": {
+      "text": "",
+      "description": "色の状態・補足"
+    },
+    "color_part_3": {
+      "text": "",
+      "description": "部位名"
+    },
+    "color_hex_3": {
+      "text": "",
+      "description": "HEX値"
+    },
+    "color_note_3": {
+      "text": "",
+      "description": "色の状態・補足"
+    },
+    "color_part_4": {
+      "text": "",
+      "description": "部位名"
+    },
+    "color_hex_4": {
+      "text": "",
+      "description": "HEX値"
+    },
+    "color_note_4": {
+      "text": "",
+      "description": "色の状態・補足"
+    },
+    "expression_heading": {
+      "text": "基本表情",
+      "description": "基本表情"
+    },
+    "expression_description": {
+      "text": "",
+      "description": "基本表情の説明"
+    },
+    "rendering_heading": {
+      "text": "色と描写",
+      "description": "色と描写"
+    },
+    "rendering_description": {
+      "text": "",
+      "description": "線・塗り・陰影の説明"
+    },
+    "footer_note": {
+      "text": "",
+      "description": "版・更新日・承認状態など"
+    }
+  },
+  "images": {
+    "turnaround_front": {
+      "file": "",
+      "description": "正面の全身画像"
+    },
+    "turnaround_side": {
+      "file": "",
+      "description": "側面の全身画像"
+    },
+    "turnaround_back": {
+      "file": "",
+      "description": "背面の全身画像"
+    },
+    "basic_expression": {
+      "file": "",
+      "description": "正面固定の顔アップ"
+    }
+  }
+}
