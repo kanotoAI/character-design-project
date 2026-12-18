@@ -21,3 +21,7 @@
 ## 2026-12-17 現行基準
 - 現時点の作画基準は `04_documents/aya_character_design_sheet_v2.png`。詳細は manifest.md と appearance.md を参照。
 - 画像のGitHubアップロードはMuse担当。
+
+## 共通テンプレート
+- [素体資料 共通テンプレートv3](../../templates/character_body/v3/)
+- [共通テンプレート運用手順](../../templates/character_body/v3/共通テンプレート運用.md)
